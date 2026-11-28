@@ -1,7 +1,7 @@
 **𝗟𝗔𝗬𝗢𝗨𝗧 𝗜𝗡𝗧𝗘𝗡𝗗𝗘𝗗 𝗙𝗢𝗥 𝗟𝗔𝗣𝗧𝗢𝗣**◞ ᶻ 𝗓 𐰁
 
 ꒰ঌ゛꒰"♫ **_ᴡʜᴀᴛ ᴅᴏ ʏᴏᴜ ᴡᴀɴᴛ? ᴡʜᴀᴛ ᴅᴏ ʏᴏᴜ ɴᴇᴇᴅ? ɪ ᴄᴀɴ ꜱᴇᴇ ᴛʜᴇ ᴡᴀʏ ʏᴏᴜ'ʀᴇ ʟᴏᴏᴋɪɴɢ, ʟɪᴋᴇ ɪ'ᴍ ʏᴏᴜʀ ʟɪᴛᴛʟᴇ ᴛɪᴄᴋᴇᴛ._** ♫. . ."꒱ ᯓ★!
-<img width="675" height="360" alt="lilith-hazbin-hotel" src="https://github.com/user-attachments/assets/8c278039-71ca-4919-949e-140a9da672f8" />
+<img width="675" height="360" alt="depressed-hazbin-hotel" src="https://github.com/user-attachments/assets/d7c616ba-a9ad-4260-b2a9-c441eb200fe0" />
 
 
 
