@@ -1,7 +1,8 @@
 **𝗟𝗔𝗬𝗢𝗨𝗧 𝗜𝗡𝗧𝗘𝗡𝗗𝗘𝗗 𝗙𝗢𝗥 𝗟𝗔𝗣𝗧𝗢𝗣**◞ ᶻ 𝗓 𐰁
 
 ꒰ঌ゛꒰"♫ **_ᴡʜᴀᴛ ᴅᴏ ʏᴏᴜ ᴡᴀɴᴛ? ᴡʜᴀᴛ ᴅᴏ ʏᴏᴜ ɴᴇᴇᴅ? ɪ ᴄᴀɴ ꜱᴇᴇ ᴛʜᴇ ᴡᴀʏ ʏᴏᴜ'ʀᴇ ʟᴏᴏᴋɪɴɢ, ʟɪᴋᴇ ɪ'ᴍ ʏᴏᴜʀ ʟɪᴛᴛʟᴇ ᴛɪᴄᴋᴇᴛ._** ♫. . ."꒱ ᯓ★
-<img width="675" height="360" alt="shadow-milk-cookie-fount-of-knowledge" src="https://github.com/user-attachments/assets/24f802ac-2ebd-419d-9565-b3c870c3b284" />
+<img width="675" height="360" alt="image0" src="https://github.com/user-attachments/assets/772e6a6d-c918-40b3-b9e0-9c1ca19a7922" />
+
 
 
 ╔════════════════════════༻⏔⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔⏔༺════════════════════════╗
