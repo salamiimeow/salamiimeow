@@ -1,7 +1,7 @@
 **𝗟𝗔𝗬𝗢𝗨𝗧 𝗜𝗡𝗧𝗘𝗡𝗗𝗘𝗗 𝗙𝗢𝗥 𝗟𝗔𝗣𝗧𝗢𝗣**◞ ᶻ 𝗓 𐰁
 
 ꒰ঌ゛꒰"♫ **_ɢᴇᴛ ʟᴏᴏꜱᴇ, ʟᴇᴛ ɪɴʜɪʙɪᴛɪᴏɴꜱ ꜱʟɪᴅᴇ. ʏᴏᴜ'ʀᴇ ʟᴏꜱɪɴɢ ᴛᴏ ʏᴏᴜʀ ᴘʀᴇᴄɪᴏᴜꜱ ᴘʀɪᴅᴇ!_** ♫. . ."꒱ ᯓ★!
-<img width="675" height="360" alt="depressed-hazbin-hotel" src="https://github.com/user-attachments/assets/d7c616ba-a9ad-4260-b2a9-c441eb200fe0" />
+<img width="675" height="360" alt="femme-soule-pukey-goddess-shot-trick" src="https://github.com/user-attachments/assets/1a90d7e8-49bd-42da-883f-ca33911a6a9f" />
 
 
 
